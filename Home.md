@@ -60,10 +60,10 @@ Comments can be added to section nodes by having a special entry# in the list wh
 ## Example Usage
 ```
 function resetConfig():
-    set {config::foo} = "hello"
-    set {config::foo::bar} = "world"
-    set {config::#foo} = "this is a comment for a key-value node"
-    set {config::#>foo} = "this is a comment for a section node"
+    set {config::foo} to "hello"
+    set {config::foo::bar} to "world"
+    set {config::##foo} to "this is a comment for a key-value node"
+    set {config::##>foo} to "this is a comment for a section node"
 ```
 
 Produces the configuration:
