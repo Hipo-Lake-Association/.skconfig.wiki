@@ -27,7 +27,7 @@ This is how your variables will look like
 ```
 
 ## Parsers
-By default, skconfig only supports string, integer, double and boolean types. If you want to add support for another type you will have to register your own parser.
+By default, skconfig only supports string, integer, double and boolean types. If you want to add support for another types you will have to register your own parser.
 
 ### Example Item Type Parser
 ```
