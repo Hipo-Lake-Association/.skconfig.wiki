@@ -8,7 +8,7 @@ Syntax:
 load [script] config[uration] %string% in[to] %~objects%
 ```
 
-Example Usage
+## Example Usage
 Config File
 ```
 foo:
