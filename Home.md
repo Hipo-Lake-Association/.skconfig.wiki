@@ -56,3 +56,19 @@ If the file does not exist, a new one is created.
 Comments can be added to entry nodes by having a special entry in the list whose key is prefixed with `\#`.
 
 Comments can be added to section nodes by having a special entry# in the list whose key is prefixed with `\#>`.
+
+## Example Usage
+```
+function resetConfig():
+    set {config::foo} = "hello"
+    set {config::foo::bar} = "world"
+    set {config::#foo} = "this is a comment for a key-value node"
+    set {config::#>foo} = "this is a comment for a section node"
+```
+
+Produces the configuration:
+```
+foo: # this is a comment for a section node
+    bar: "world"
+foo: "hello" # this is a comment for a key-value node
+```
