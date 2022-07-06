@@ -51,4 +51,4 @@ If the file does not exist, a new one is created.
 
 Comments can be added to entry nodes by having a special entry in the list whose key is prefixed with `\#`.
 
-Comments can be added to section nodes by having a special entry# in the list whose key is prefixed with `\#> .
+Comments can be added to section nodes by having a special entry# in the list whose key is prefixed with `\#>`.
