@@ -43,3 +43,8 @@ on load:
 By using this, you can now use item types like `stone`, `diamond helmet` in your config now.
 
 # Writing
+Writes the contents of a list variable to a config file.<nl>
+All previous contents of the file are overwritten.<nl>
+If the file does not exist, a new one is created.<nl>
+Comments can be added to entry nodes by having a special entry in the list whose key is prefixed with '\#'.<nl>
+Comments can be added to section nodes by having a special entry# in the list whose key is prefixed with '\#>'.
