@@ -41,3 +41,5 @@ on load:
     register config "item" handler with function "process_item"
 ```
 By using this, you can now use item types like `stone`, `diamond helmet` in your config now.
+
+# Writing
