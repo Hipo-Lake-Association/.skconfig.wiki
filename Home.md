@@ -38,7 +38,7 @@ function parseItem(input: object, parse: boolean) :: object:
         return "%{_object}%"
 
 on load:
-    register config "item" handler with function "process_item"
+    register config "item" handler with function "parseItem"
 ```
 By using this, you can now use item types like `stone`, `diamond helmet` in your config now.
 
