@@ -25,3 +25,19 @@ This is how your variables will look like
 {config::foo} = "hello"
 {config::foo::bar} = "world"
 ```
+
+## Parsers
+By default, skconfig only supports string, integer, double and boolean types. If you want to add support for another type you will have to register your own parser.
+
+### Example Item Type Parser
+```
+function parseItem(input: object, parse: boolean) :: object:
+    if {_parse} is true: # it means the input should undergo parsing
+        return {_object} parsed as item
+    else: # serialise (convert to config string)
+        return "%{_object}%"
+
+on load:
+    register config "item" handler with function "process_item"
+```
+By using this, you can now use item types like `stone`, `diamond helmet` in your config now.
