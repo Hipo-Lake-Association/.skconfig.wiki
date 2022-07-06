@@ -1,4 +1,4 @@
-Welcome to the .skconfig wiki!
+Welcome to the .skconfig wiki! This is a basic system to facilitate access to Skript's simplistic configuration format.
 
 # Reading
 Maps the contents of a config to a list variable. This fails for inexistent files or files that violate the format.
