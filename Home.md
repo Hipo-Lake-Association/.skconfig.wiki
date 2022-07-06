@@ -42,6 +42,10 @@ on load:
 ```
 By using this, you can now use item types like `stone`, `diamond helmet` in your config now.
 
+
+***
+
+
 # Writing
 Writes the contents of a list variable to a config file.
 
