@@ -2,7 +2,7 @@
 > .skconfig is a basic system to facilitate access to [Skript](https://github.com/SkriptLang/Skript)'s simplistic configuration format. It is implemented within the 'Skript' language itself, requiring only the [skript-reflect](https://github.com/TPGamesNL/skript-reflect) addon to work.
 
 # Overview
-.skconfig is designed to be a simplistic yet flexible approach to configurations. By default, .skconfig comes with support for a minimal number of basic types/constructs, but allows for easy extension of the format for those who seek further customisability.
+.skconfig is designed to be a simplistic yet flexible approach to configurations. By default, .skconfig comes with support for a minimal number of basic types/constructs, but allows for easy extension for those who seek further customisability.
 
 It uses Skript's native configuration format which is very easy to read and understand. Hence this format is at the base of all scripts, most Skript users should already be familiar with it.
 
