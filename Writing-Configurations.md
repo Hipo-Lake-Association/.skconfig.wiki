@@ -29,6 +29,17 @@ lalala: true
 
 By default, the only types supported by .skconfig are: `string`, `integer`, `number`, `boolean`. To extend the type set of .skconfig, users can register their custom value handlers.
 
+**Note:** The variable to file mapping might not always be in the same order. This is because Skript's implementation of list variable sorts entries of a list specially, which can mess up reading the variable. The following code:
+```
+{thing::b} = 1
+{thing::a} = 2
+```
+would produce:
+```
+a: 2
+b: 1
+```
+
 ## Node Comments
 Writing also allows you to specify comments for nodes. This is done by simply adding a new entry in the list variable, prefixed with a special sequence. The prefix for simple key-value nodes is `#`, while for section nodes it's `#>`. **Note:** The comment symbol must be doubled to be escaped within a script.
 
